@@ -58,7 +58,11 @@ def encoded(t):
     #list comprehension
     return(encoded)
 while True:
-    text=input('enter a text')
-    print(encoded(text))
+    text=input('enter a text').split()
+    for x in range(len(text)):
+        print(encoded(text[x]))
+
+
+
 
     
